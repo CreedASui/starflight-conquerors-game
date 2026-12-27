@@ -18,6 +18,8 @@ Ships that fight well rise in rank, and the best ones earn a name. Ships that fa
 
 You need Windows 10 or 11 (64 bit) and a graphics card that can do DirectX 12.
 
+A film of three minutes opens the game. Any key or click skips it.
+
 ## Updates
 
 You only download it once. The game asks this page for a newer version, loads what has changed while you play, and installs it the next time you start it. It sends nothing about you. You can switch it off under Options, Game.
