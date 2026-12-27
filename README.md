@@ -4,7 +4,9 @@ A space strategy game for Windows. Build a base among the asteroids, raise a fle
 
 There are fifteen kinds of maps, from ice rings to a graveyard of dead ships, and none comes out the same twice. Asteroids crack and burst under fire, and some of them block a shortcut that you can shoot open.
 
-![Two fleets fight over an asteroid field](battle.jpg)
+Ships that fight well rise in rank, and the best ones earn a name. Ships that fall leave glowing pieces, and whoever flies past them first gets the ore. If you like a goal, there are five challenges with bronze, silver and gold medals.
+
+![A Charter flagship breaks apart in front of a blue sun](battle.jpg)
 
 ## Download
 
@@ -28,9 +30,9 @@ You only download it once. The game asks this page for a newer version, loads wh
 | **Driftwake Caravan** | Machines that cut with beams of light, and stations that can move |
 | **The Marrow** | Living ships of flesh and bone that grow on asteroids and bite |
 
-![A black hole drinks the sun](blackhole.jpg)
+![A black hole tears a station apart](blackhole.jpg)
 
-Comets, meteor showers, solar storms and wandering planets cross the map now and then, and all of them leave something to collect. A black hole is rare. It tears ships and stations apart, and when it reaches the sun, it drinks it and grows.
+Comets, meteor showers, solar storms and wandering planets cross the map now and then, and all of them leave something to collect. A black hole is rare. It bends the light of the stars around it and pulls ships and stations into burning threads. When it reaches the sun, it drinks it and grows.
 
 ## Credits
 
