@@ -2,11 +2,13 @@
 
 A space strategy game for Windows. Build a base among the asteroids, raise a fleet and fight for the last sector. Up to eight sides share a map, and you can team up with computer players or take on all seven.
 
+There are fifteen kinds of maps, from ice rings to a graveyard of dead ships, and none comes out the same twice. Asteroids crack and burst under fire, and some of them block a shortcut that you can shoot open.
+
 ![Two fleets fight over an asteroid field](battle.jpg)
 
 ## Download
 
-**[Starflight-Conquerors.zip](https://github.com/CreedASui/starflight-conquerors-game/releases/latest/download/Starflight-Conquerors.zip)** (1.5 GB)
+**[Starflight-Conquerors.zip](https://github.com/CreedASui/starflight-conquerors-game/releases/latest/download/Starflight-Conquerors.zip)** (1.7 GB)
 
 1. Unpack the whole zip, for example on the desktop.
 2. Start `Starflight.exe` in the folder.
